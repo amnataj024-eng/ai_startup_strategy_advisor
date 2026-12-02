@@ -1,0 +1,18 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.egg-info/
+# App data
+data/*.db
+data/*.sqlite
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
